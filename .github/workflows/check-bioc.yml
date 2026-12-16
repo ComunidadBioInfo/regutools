@@ -70,7 +70,10 @@ env:
   has_RUnit: 'false'
   cache-version: 'cache-v1'
   run_docker: 'false'
-  bioc_version: 'bioc-devel'
+  bioc_version: 'bioc-release'
+  ## Temporarily using "bioc-release" instead of "bioc-devel" since bioc-devel
+  ## (R-devel) currently fails: Gviz is unavailable on Linux, BiocVersion
+  ## can't be set on Windows, and XML fails to build on macOS.
   ## Valid options are:
   ##    "bioc-release"
   ##    "bioc-devel"
